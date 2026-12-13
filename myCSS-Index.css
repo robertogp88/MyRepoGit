@@ -1,0 +1,1467 @@
+/* 🟫🟨🟪🟫🟨🟪 STYLOS 🟫🟨🟪🟫🟨🟪 */
+.card {
+    font-family: times new roman;
+    text-align: justify;
+
+    margin-left: 2.5px;
+    margin-right: 2.5px;
+	/* FONT-SIZE QUE COINCIDEN AL ZOOM 100% ANKI
+		17px iPhone
+		15px MacBook
+		*/
+
+}
+
+.card th { /* Esto es porque existía un conflicto con <th> que no se centraban como es su defecto*/
+    text-align: center;
+}
+
+
+
+/* 🟫🟨🟪🟫🟨🟪 CAMPOS 🟫🟨🟪🟫🟨🟪 */
+/* 🟫🟨🟪🟫🟨🟪 CAMPOS 🟫🟨🟪🟫🟨🟪 */
+/* 🟫🟨🟪🟫🟨🟪 CAMPOS 🟫🟨🟪🟫🟨🟪 */
+
+
+.CampoTit {
+  text-align: center;
+  border-style: solid;
+  border-width: initial;
+  border-radius: 5px;
+  box-shadow: inset 0 0 10px 0 gray;
+
+
+  padding-left: 0.25em;
+  padding-right: 0.25em;
+  margin-bottom: 1em;
+}
+
+
+.Campo1 {
+  	border-style: dotted;
+  	border-width: thin;
+  	border-radius: 5px;
+  	box-shadow: inset 0 0 10px 0 gray;
+
+
+	padding-left: 0.25em;
+	padding-right: 0.25em;
+	margin-bottom: 1em;
+}
+
+
+
+.Campo2 {
+	/* ESTE ES ES ESTILO DENTRO DE LOS CMAPOS TOGGLEADOS
+	border-style: solid;
+	border-color: beige; */
+
+	padding-left: 0.25em;
+	padding-right: 0.25em;
+	text-align: justify;
+}
+
+
+
+
+
+
+
+
+/* 🟢🟢🟢🟢🟢 SELECTORES DE TIPO-ETIQUETA 🟢🟢🟢🟢🟢 */
+/* 🟢🟢🟢🟢🟢 SELECTORES DE TIPO-ETIQUETA 🟢🟢🟢🟢🟢 */
+/* 🟢🟢🟢🟢🟢 SELECTORES DE TIPO-ETIQUETA 🟢🟢🟢🟢🟢 */
+
+
+/* ❌❌❌❌❌❌ LINEA SEPARADORA DE RESPUESTAS ❌❌❌❌❌❌ */
+.hr{
+	margin: 20px auto;
+	border: double;
+	border-radius: 50px;
+	font-size: 2.5px;
+
+
+	background: repeating-linear-gradient(
+	  -45deg,
+	  white,
+	  white 5px,
+	  black 5px,
+	  black 10px
+	);
+}
+
+
+
+/* ❌❌❌❌❌❌ ETIQUETA <HR> ❌❌❌❌❌❌ */
+
+hr{
+	max-width: 75%;
+	border-bottom: 1.5px dashed gray;
+}
+
+
+
+/* ❌❌❌❌❌❌ ETIQUETA <h> ❌❌❌❌❌❌ */
+h1, h2, h3 {
+    margin-bottom: 0px;
+}
+
+
+
+
+/* ❌❌❌❌❌❌ ETIQUETA <IMG> ❌❌❌❌❌❌ */
+img {
+	display:block;
+	margin:auto;
+	margin-top: 2.5px;
+	margin-bottom: 2.5px;
+
+   border:groove;
+   border-radius: 5px;
+   /* border-color:blue; */
+}
+
+
+
+
+
+
+
+/*❌ FORMATO DE TEXTO ❌*/
+
+u {
+    text-decoration: underline;
+    text-decoration-color: blue;
+}
+
+
+
+/*❌ LISTAS ❌*/
+ul, ol {
+  margin-top: 0px;
+
+  margin-left: 0em;        /* Elimina margen exterior */
+  padding-left: 0em;     /* Ajusta el espacio interior — puedes probar con 0.5em o 0.8em */
+  list-style-position: inside; /* Hace que el símbolo esté dentro del bloque de texto */
+}
+
+
+
+li {
+ margin-left: 0em;
+
+  margin-top: 0px;
+
+
+  padding-left: 0em;     /* Ajusta el espacio interior — puedes probar con 0.5em o 0.8em */
+  list-style-position: inside; /* Hace que el símbolo esté dentro del bloque de texto */
+}
+
+
+
+
+
+
+/*🟢🟢🟢PREFORMATED🟢🟢🟢*/
+/*🟢🟢🟢PREFORMATED🟢🟢🟢*/
+/*🟢🟢🟢PREFORMATED🟢🟢🟢*/
+[xwrap]{
+	white-space: pre-wrap;
+}
+
+
+[ywrap]{
+	white-space: normal;
+}
+
+
+pre {
+    white-space: pre-wrap !important; /* Mantiene espacios y rompe líneas */
+    line-height: 1.4 !important;
+    margin: 0 !important;
+    max-width: 100%;             /* Define el ancho máximo del contenedor */
+
+   /* font-family: inherit !important; Hereda la fuente normal de la tarjeta */
+
+
+/* PARA QUE EL CONTENIDO DE LA ETIQUETA SE AJUSTE AL CONTENEDOR Y NO SEAN LINEAS LARGAS*/
+  /*word-break: break-all;       Rompe palabras largas si es necesario */
+  text-align: justify;
+  overflow-wrap: break-word;
+}
+
+
+/* Neutraliza cualquier bloque o salto que el editor cree al pulsar Enter */
+pre div, pre p, pre br {
+    /*margin: 0 !important; Elimino esto para que deje poner márgenes dentro en divs dentro de pre*/
+    padding: 0 !important;
+    line-height: 1.4 !important;
+    font-family: inherit !important;
+}
+
+
+
+[pre0]{
+/* VALORES <PRE> POR DEFECTO; */
+    display: block;
+    font-family: monospace;
+    /* white-space: pre; */
+    margin: 1em 0;
+
+/* VALORES AÑADIDOS - AJUSTES PARA EVITAR CORTES Y RESPETAR PROPIEDADES */
+  white-space: pre-wrap !important; /* Mantiene espacios y rompe líneas */
+  /*word-break: break-all;        Rompe palabras largas si es necesario */
+  word-break: normal !important;      /* EVITA que se rompan palabras a la mitad */
+  overflow-wrap: normal !important;  /* EVITA que las palabras se corten al final del margen */
+  -webkit-hyphens: none !important;  /* Desactiva los guiones en iOS/AnkiMobile */
+  hyphens: none !important;
+
+  max-width: 100%;             /* Define el ancho máximo del contenedor */
+
+  line-height: 1.4 !important;
+  margin: 0 !important;
+  /* text-align: justify; */
+  /* font-family: inherit !important; Hereda la fuente normal de la tarjeta */
+}
+
+
+
+
+
+
+
+
+/* Elimina la primera linea en los elementos que tengan este selector */
+[pre_x] {
+  background-color: transparent;
+  /*padding: 12px 16px;
+  margin: 18px 0; */
+}
+
+
+
+[pre_dest]{
+  background-color: #fff8e6;
+  border-left: 4px solid #f1c40f;
+  /*padding: 12px 16px;
+  margin: 18px 0; */
+  border-radius: 0 6px 6px 0;
+}
+
+[pre_cita]{
+  background-color: #f8f9fa;
+  border-left: 4px solid #6c757d;
+  /*padding: 10px 15px;
+  margin: 18px 0;*/
+  color: #495057;
+}
+
+code{
+	display: block;  /* Lo convierte en un bloque visible */
+	white-space: pre-wrap !important;
+    line-height: 1.4 !important;
+    /* margin: 0 !important; */
+	padding: 5px !important;
+	background-color: orange;
+	border-radius: 10px;
+
+	border-radius: 10px;
+
+} 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* 🟢🟢🟢🟢🟢 SELECTORES DE CLASE 🟢🟢🟢🟢🟢 */
+/* 🟢🟢🟢🟢🟢 SELECTORES DE CLASE 🟢🟢🟢🟢🟢 */
+/* 🟢🟢🟢🟢🟢 SELECTORES DE CLASE 🟢🟢🟢🟢🟢 */
+
+/* ❌❌❌❌❌❌ RECORDATORIO DE-CORRIDO ANTES DE MOSTAR RESPUESTA ❌❌❌❌❌❌ CAMPOS -> Multi-Info, Paises, Biografías, Multi-Bio, */
+.corrido{
+	width: fit-content;
+	margin: auto;
+	margin-bottom:-4%;
+	margin-top:-3%;
+
+   border-radius: 25px;
+}
+
+
+
+/* ❌❌❌❌❌❌ CAMPOS SCROLEABLES ❌❌❌❌❌❌ */
+.scroll {
+    display: block;
+    box-sizing: content-box;
+    overflow-y: scroll;
+	border-radius: 2.5%;
+
+    /* El fondo que ya tenías */
+    background-color: rgb(73, 73, 73);
+
+    /* ESTA ES LA CLAVE: Forzamos el blanco */
+    color: white !important;
+
+    max-width: 100%; /* Cambiado 'auto' por '100%' para evitar errores */
+    max-height: 500px;
+}
+
+
+
+/* ❌❌❌ ENLACES DE BÚSQUEDA WEB: Google, GPT, RAE... ❌❌❌ */
+.busqueda-web {
+	border-style: solid;
+	border-width: thin;
+
+
+	text-align: center;
+	padding: 2.5px;
+
+
+	width: fit-content;
+	margin: 0 auto;
+}
+
+
+
+
+
+/* ❌❌❌ 🟢ACLARACIONES🟢 ❌❌❌   ->  NOTAS: Paises,  Traducc, Definiciones, Fonetica, */
+.aclaraciones{
+	margin: auto;
+	width: fit-content;
+	border-radius: 50px;
+}
+
+
+
+/* ❌❌❌ 🔴CONFUSIONES🔴 ❌❌❌ ->  NOTAS: Paises, Multi-Traducc, Traducc, Definiciones, Fonética, */
+.confusiones{
+	border-radius: 50px;
+
+	margin: auto;
+	width: fit-content;
+}
+
+
+/* ❌❌❌ 🟡SINONIM🟡 ❌❌❌ ->  NOTAS: Paises, Multi-Traducc, Definiciones, */
+.sinonim{
+	width:fit-content;
+	margin: auto;
+	border-radius: 50px;
+}
+
+
+
+
+/* ❌❌❌ 🟠SIMILAR/PARECIDO🟠 ❌❌❌ ->  NOTAS: Multi-Traducc, Traducc, Definiciones, Fonética, */
+.similar{
+	width:fit-content;
+	margin: auto;
+	border-radius: 50px;
+}
+
+
+
+
+
+/* 🟣🟣🔵🔵🟠🟠 COMBINANDO JAVA-SCRIPT 🟣🟣🔵🔵🟠🟠 */
+/* 🟣🟣🔵🔵🟠🟠 COMBINANDO JAVA-SCRIPT 🟣🟣🔵🔵🟠🟠 */
+/* 🟣🟣🔵🔵🟠🟠 COMBINANDO JAVA-SCRIPT 🟣🟣🔵🔵🟠🟠 */
+
+/*❌ TEXTO OCULTO: ¿PARA MOSTRAR LO OCULTADO AL HACER TAP?❌*/
+/*
+.txtOc {
+  filter: blur(10px);
+  cursor: pointer;
+}
+
+[txtOc]{
+  filter: blur(10px);
+  cursor: pointer;
+}
+*/
+
+
+
+/* 🟢 PARA ESTOS "MOSTRADO" HAY UN CÓDIGO JS 🟢 */
+
+/*
+.txtOc.mostrado {
+  filter: none;
+}
+
+[txtOc].mostrado{
+  filter: none;
+}
+*/
+
+
+
+[txtOc] {
+  filter: blur(5px);     /* ocultamos el texto real */
+  text-shadow:
+    0 0 6px  rgba(170, 80, 255, 0.85),
+    0 0 12px rgba(140, 60, 220, 0.65),
+    0 0 18px rgba(110, 40, 180, 0.45);
+  cursor: pointer;
+
+}
+
+[txtOc].mostrado {
+  filter: none;
+  color: inherit;            /* vuelve el color normal */
+  text-shadow: none;         /* quitamos el efecto verde */
+}
+
+
+
+
+
+
+/*🟢🟢🟢 CLOZES-CLOZES-CLOZES 🟢🟢🟢*/
+/*🟢🟢🟢 CLOZES-CLOZES-CLOZES 🟢🟢🟢*/
+/*🟢🟢🟢 CLOZES-CLOZES-CLOZES 🟢🟢🟢*/
+
+/* CLOZES VERDES y AMARILLOS */
+.cloze{
+  color: green;      /* CLOZES AMARILLOS */
+  background-color: rgba(251, 192, 45, 0.2); /* Fondo suave */
+  border-radius: 4px;
+}
+
+/* RESALTA CLOZES INACTIVOS DENTRO DE UN MISMO CAMPO */
+.cloze-inactive:not(.cloze-revealed) {
+   color:green;
+}
+
+
+/* RESALTA CLOZES INACTIVOS DE DISTINTO CAMPO */
+    /* 1. Limpiamos el texto del contenido-limpio mediante código no es posible en CSS,
+  pero podemos ocultarlo si el padre tiene un cloze activo */
+.bloque-campo:has(.cloze) .contenido-limpio {
+	display: none !important;
+}
+
+.cloze-limpio {
+	color: darkcyan !important;
+}
+
+
+
+
+
+
+
+
+/*🟢🟢🟢TOGGLES: Triángulos🟢🟢🟢*/
+/*🟢🟢🟢TOGGLES: Triángulos🟢🟢🟢*/
+/*🟢🟢🟢TOGGLES: Triángulos🟢🟢🟢*/
+details {
+  display: block;
+  box-sizing: border-box;
+
+  /* ESTADO PLEGADO: Centrado y ajustado al texto */
+  width: fit-content;
+  margin: 0 auto; /* <--- Esta es la clave: Centra horizontalmente */
+
+  border: 2px solid rgb(170, 170, 170);
+  border-radius: 8px;
+  padding-left: 10px;
+  padding-right: 10px;
+}
+
+/* ESTADO DESPLEGADO: Centrado y al x% */
+details[open] {
+  width: 97.5%;
+  /* No hace falta repetir el margin: 0 auto porque ya lo hereda de arriba */
+}
+
+/* El resto de tu código (summary, triángulo, etc.) se queda igual
+summary {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  list-style: none;
+  cursor: pointer;
+  border-bottom: 1px dashed #ccc;
+  padding-bottom: 5px;
+  padding-top: 2px;
+}*/
+summary { /*Modificado por el de arriba para ver si se centra la segunda linea del summary tras un <br> */
+  display: block; /* O text-align: center directamente */
+  text-align: center;
+  list-style: none;
+  cursor: pointer;
+  border-bottom: 1px dashed #ccc;
+  padding-bottom: 5px;
+  padding-top: 2px;
+}
+
+
+
+summary::-webkit-details-marker {
+  display: none;
+}
+
+/*
+summary::before {
+  content: '►';
+  display: block;
+  font-size: 12px;
+  color: #e74c3c;
+  transition: transform 0.2s, color 0.2s;
+  transform-origin: center;
+}*/
+summary::before {
+  content: '►';
+  display: block; /* Lo fuerza a colocarse en su propia línea arriba */
+  width: fit-content;
+  margin: 0 auto 4px auto; /* Centra el triángulo y le deja un pequeño margen inferior */
+  font-size: 12px;
+  color: #e74c3c;
+  transition: transform 0.2s, color 0.2s;
+  transform-origin: center;
+}
+
+
+details[open] summary::before {
+  transform: rotate(90deg);
+  color: #2ecc71;
+}
+
+
+
+/* Borde  izquierdo rojo en los details
+details > summary ~ * {
+  border-left: 2.5px solid red;
+}
+*/
+
+
+
+/* ESTOS DOS SELECTORES ES PARA UN TRIÁNGULO NARANJA EN LOS TOGGLES*/
+.contenedor {
+  display: flex;
+  flex-direction: column;   /* clave: apila triángulo y texto */
+  align-items: center;      /* centra horizontalmente */
+
+  gap: 4px;
+
+
+  border: 2px solid rgb(170, 170, 170);
+  border-radius: 8px;
+  padding-left: 10px;
+  padding-right: 10px;
+}
+
+
+.triangulo {
+  margin-top: 5px;
+  border-left: 6px solid transparent;
+  border-right: 6px solid transparent;
+  border-top: 8px solid currentColor;
+
+  color: orange;
+}
+
+
+/* EJEMPLO DE USO DE ESTOS TRIÁNGULOS NARANJAS
+
+<div class="contenedor">
+  <span class="triangulo"></span>
+  TxCABEZA
+  <div>
+  TxCUERPO
+  </div>
+</div>
+
+*/
+
+
+
+
+
+
+/* 🟧 🟧 🟧 ESTILO DEL BORDE SUMMARUY "SMR9" 🟧 🟧 🟧 */
+/* 🟧 🟧 🟧 ESTILO DEL BORDE SUMMARUY "SMR9" 🟧 🟧 🟧 */
+/* 🟧 🟧 🟧 ESTILO DEL BORDE SUMMARUY "SMR9" 🟧 🟧 🟧 */
+
+
+:root{
+    --smr9-bg:#dfe7ee;
+    --smr9-text:#2f3b46;
+    --smr9-border:#b4c1cd;
+}
+
+body.night-mode,
+:root[data-theme="dark"]{
+    --smr9-bg:#3b4652;
+    --smr9-text:#eef4fa;
+    --smr9-border:#657484;
+}
+
+@media (prefers-color-scheme:dark){
+    :root{
+        --smr9-bg:#3b4652;
+        --smr9-text:#eef4fa;
+        --smr9-border:#657484;
+    }
+}
+
+.smr9-label{
+    display:block;
+    text-align:right;
+    margin-top:.5em;
+    padding:.25em .5em;
+    border-top:1px solid var(--smr9-border);
+    border-radius:4px;
+    background:var(--smr9-bg)!important;
+    color:var(--smr9-text)!important;
+    font-size:.7em;
+    opacity:.75;
+	font-weight:bold;
+
+
+}
+
+
+details{
+    transition:height 0.5s ease;
+    overflow:hidden;
+}
+
+summary{
+    cursor:pointer;
+}
+
+
+/* 🟧 🟧 🟧 FINAL: ESTILO DEL BORDE SUMMARUY "SMR9" 🟧 🟧 🟧 */
+/* 🟧 🟧 🟧 FINAL: ESTILO DEL BORDE SUMMARUY "SMR9" 🟧 🟧 🟧 */
+/* 🟧 🟧 🟧 FINAL: ESTILO DEL BORDE SUMMARUY "SMR9" 🟧 🟧 🟧 */
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* 🟢🟢🟢🟢🟢 Mys SELECTORES UNIVERSALES 🟢🟢🟢🟢🟢 */
+/* 🟢🟢🟢🟢🟢 Mys SELECTORES UNIVERSALES 🟢🟢🟢🟢🟢 */
+/* 🟢🟢🟢🟢🟢 Mys SELECTORES UNIVERSALES 🟢🟢🟢🟢🟢 */
+
+
+[fijar]{  /* Para fijar elementos en la parte superior  EXTRAÍDO DE LAS PLANTILLAS DE LAS NOTAS "CLOZE BASIC y FP"*/
+  position: sticky;
+  top: 0;
+  z-index: 10;
+
+	margin-bottom: 5px;
+
+	background-color: rgb(124, 119, 119);
+  border-radius: 5px;
+
+}
+
+
+
+
+
+[apdo] {
+    text-align: justify !important;
+}
+
+[apdo] > span:first-child {
+    display: block;
+    text-align: right !important;
+    font-size: 10px !important;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+
+
+/* ❌ COLUMNAS ❌ */
+[myColum] {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 25px;
+}
+
+
+/* ❌ PÁRRAFOS ❌ */
+p {
+  margin-top: 0.5em;
+  margin-bottom: 0.5em;
+}
+
+
+.p-ctr {
+	text-align: center;
+}
+
+[p-ctr]{
+	text-align: center;
+}
+
+
+
+.p-jtf{
+	text-align: justify;
+}
+
+[p-jtf]{
+	text-align: justify;
+}
+
+
+
+.p-dcha{
+	text-align: right;
+}
+
+[p-dcha]{
+	text-align: right;
+
+}
+
+
+
+
+
+/* ❌ SEPARACIÓN-SANGRÍAS-MARGIN ❌ */
+/* ❌ Izquierda ❌ */
+[sepI_0]{margin-left: 0px;}
+
+
+[sepI_2c5]{margin-left: 2.5px;}
+[sepI_-2c5]{margin-left: -2.5px;}
+
+[sepI_5]{margin-left: 5px;}
+[sepI_-5]{margin-left: -5px;}
+
+[sepI_7c5]{margin-left: 7.5px;}
+[sepI_-7c5]{margin-left: -7.5px;}
+
+[sepI_10]{margin-left: 10px;}
+[sepI_-10]{margin-left: -10px;}
+
+/* ❌ Derecha ❌ */
+[sepD_0]{margin-right: 0px;}
+
+
+[sepD_2c5]{margin-right: 2.5px;}
+[sepI_-2c5]{margin-right: -2.5px;}
+
+[sepD_5]{margin-right: 5px;}
+[sepI_-5]{margin-right: -5px;}
+
+[sepD_7c5]{margin-right: 7.5px;}
+[sepI_-7c5]{margin-right: -7.5px;}
+
+[sepD_10]{margin-right: 10px;}
+[sepD_-10]{margin-right: -10px;}
+
+/* ❌ Arriba ❌ */
+[sepAR_0]{margin-top: 0px;}
+
+
+[sepAR_2c5]{margin-top: 2.5px;}
+[sepAR_-2c5]{margin-top: -2.5px;}
+
+[sepAR_5]{margin-top: 5px;}
+[sepAR_-5]{margin-top: -5px;}
+
+[sepAR_7c5]{margin-top: 7.5px;}
+[sepAR_-7c5]{margin-top: -7.5px;}
+
+[sepAR_10]{margin-top: 10px;}
+[sepAR_-10]{margin-top: -10px;}
+
+/* ❌ Abajo ❌ */
+[sepAB_0]{margin-bottom: 0px;}
+
+
+[sepAB_2c5]{margin-bottom: 2.5px;}
+[sepAB_-2c5]{margin-bottom: -2.5px;}
+
+[sepAB_5]{margin-bottom: 5px;}
+[sepAR_-5]{margin-bottom: -5px;}
+
+[sepAB_7c5]{margin-bottom: 7.5px;}
+[sepAB_-7c5]{margin-bottom: -7.5px;}
+
+[sepAB_10]{margin-bottom: 10px;}
+[sepAB_-10]{margin-bottom: -10px;}
+
+
+
+
+
+
+
+/* ❌ ESPACIOS-PADDING ❌ */
+/* ❌ Izquierda ❌ */
+[espI_0]{margin-left: 0px;}
+
+
+[espI_2c5]{margin-left: 2.5px;}
+[espI_-2c5]{margin-left: -2.5px;}
+
+[espI_5]{margin-left: 5px;}
+[espI_-5]{margin-left: -5px;}
+
+[espI_7c5]{margin-left: 7.5px;}
+[espI_-7c5]{margin-left: -7.5px;}
+
+[espI_10]{margin-left: 10px;}
+[espI_-10]{margin-left: -10px;}
+
+/* ❌ Derecha ❌ */
+[espD_0]{margin-right: 0px;}
+
+
+[espD_2c5]{margin-right: 2.5px;}
+[espI_-2c5]{margin-right: -2.5px;}
+
+[espD_5]{margin-right: 5px;}
+[espI_-5]{margin-right: -5px;}
+
+[espD_7c5]{margin-right: 7.5px;}
+[espI_-7c5]{margin-right: -7.5px;}
+
+[espD_10]{margin-right: 10px;}
+[espD_-10]{margin-right: -10px;}
+
+/* ❌ Arriba ❌ */
+[espAR_0]{margin-top: 0px;}
+
+
+[espAR_2c5]{margin-top: 2.5px;}
+[espAR_-2c5]{margin-top: -2.5px;}
+
+[espAR_5]{margin-top: 5px;}
+[espAR_-5]{margin-top: -5px;}
+
+[espAR_7c5]{margin-top: 7.5px;}
+[espAR_-7c5]{margin-top: -7.5px;}
+
+[espAR_10]{margin-top: 10px;}
+[espAR_-10]{margin-top: -10px;}
+
+/* ❌ Abajo ❌ */
+[espAB_0]{margin-bottom: 0px;}
+
+
+[espAB_2c5]{margin-bottom: 2.5px;}
+[espAB_-2c5]{margin-bottom: -2.5px;}
+
+[espAB_5]{margin-bottom: 5px;}
+[espAR_-5]{margin-bottom: -5px;}
+
+[espAB_7c5]{margin-bottom: 7.5px;}
+[espAB_-7c5]{margin-bottom: -7.5px;}
+
+[espAB_10]{margin-bottom: 10px;}
+[espAB_-10]{margin-bottom: -10px;}
+
+
+
+
+
+/* ❌ TAMAÑOS DE LETRA ❌ */
+[tl-8] {font-size: 8px;}
+[tl-8c5] {font-size: 8.5px;}
+
+[tl-10] {font-size: 10px;}
+[tl-10c5] {font-size: 10.5px;}
+
+
+[tl-12] {font-size: 12px;}
+[tl-12c5] {font-size: 12.5px;}
+
+[tl-14] {font-size: 14px;}
+[tl-14c5] {font-size: 14.5px;}
+
+[tl-15] {font-size: 15px;}
+[tl-15c5] {font-size: 15.5px;}
+
+[tl-16] {font-size: 16px;}
+[tl-16c5] {font-size: 16.5px;}
+
+[tl-17] {font-size: 17px;}
+[tl-17c5] {font-size: 17.5px;}
+
+[tl-18] {font-size: 18px;}
+[tl-18c5] {font-size: 18.5px;}
+
+
+
+
+/* ❌ TAMAÑOS DE LETRA PROPORCIONALES❌ */
+[tl-sr]{
+	font-size: smaller;
+}
+
+[tl-s]{	font-size: small;}  /* */  [tl-xs]{font-size: x-small;}  /* */  [tl-xxs]{font-size: xx-small;}
+
+
+[tl-m]{
+	font-size: medium;
+}
+
+
+[tl-lr]{
+	font-size: larger;
+}
+
+[tl-l]{font-size: large;}  /* */  [tl-xl]{font-size: x-large;} /* */ [tl-xxl]{font-size: xx-large;}
+
+
+/* ❌ LETRAS ❌ */
+
+.l-b{
+	font-weight: bold;
+}
+
+[l-b]{
+	font-weight: bold;
+
+}
+
+
+
+
+.l-i{
+	font-style: italic;
+}
+
+[l-i]{
+	font-style: italic;
+
+}
+
+
+
+
+.l-u{
+	text-decoration: underline;
+}
+
+[l-u]{
+	text-decoration: underline;
+
+}
+
+
+
+
+/* ❌❌❌ COLORES, FONDOS Y BORDES ❌❌❌ */
+
+/*❌ BLANCO ❌*/
+.c-bl{
+	color: white;
+}
+
+[c-bl]{
+	color: white;
+
+}
+
+
+
+
+.f-bl{
+	background-color: white;
+}
+
+[f-bl]{
+	background-color: white;
+
+}
+
+
+
+
+.b-bl{
+	border: solid;
+	border-width: thin;
+	border-radius: 5px;
+	border-color: white;
+}
+
+[b-bl]{
+		border: solid;
+	border-width: thin;
+	border-radius: 5px;
+	border-color: white;
+}
+
+
+
+/*❌ Negro ❌*/
+.c-ng{
+	color: black;
+}
+
+[c-ng]{
+	color: black;
+
+}
+
+
+
+
+.f-ng{
+	background-color: black;
+}
+
+[f-ng]{
+	background-color: black;
+
+}
+
+
+
+
+.b-ng{
+	border: solid;
+	border-width: thin;
+	border-radius: 5px;
+	border-color: black;
+}
+
+[b-ng]{
+	border: solid;
+	border-width: thin;
+	border-radius: 5px;
+	border-color: black;
+}
+
+
+
+/*❌ Gris ❌*/
+.c-gr{
+	color: gray;
+}
+
+[c-gr]{
+	color: gray;
+
+}
+
+
+
+
+.f-gr{
+	background-color: gray;
+}
+
+[f-gr]{
+	background-color: gray;
+
+}
+
+
+
+
+.b-gr{
+	border: solid;
+	border-width: thin;
+	border-radius: 5px;
+	border-color: gray;
+}
+
+[b-gr]{
+	border: solid;
+	border-width: thin;
+	border-radius: 5px;
+	border-color: gray;
+}
+
+
+
+/*❌ Rojo ❌*/
+.c-rj{
+	color: red;
+}
+
+[c-rj]{
+	color: red;
+
+}
+
+
+
+
+.f-rj{
+	background-color: red;
+}
+
+[f-rj]{
+	background-color: red;
+
+}
+
+
+
+
+.b-rj{
+	border: solid;
+	border-width: thin;
+	border-radius: 5px;
+	border-color: red;
+}
+
+[b-rj]{
+	border: solid;
+	border-width: thin;
+	border-radius: 5px;
+	border-color: red;
+}
+
+
+
+/*❌ Verde ❌*/
+.c-vd{
+	color: #30d158;
+}
+
+[c-vd]{
+	color: #30d158;
+
+}
+
+
+
+
+.f-vd{
+	background-color: #30d158;
+}
+
+[f-vd]{
+	background-color: #30d158;
+
+}
+
+
+
+.b-vd{
+	border: solid;
+	border-width: thin;
+	border-radius: 5px;
+	border-color: #30d158;
+}
+
+[b-vd]{
+	border: solid;
+	border-width: thin;
+	border-radius: 5px;
+	border-color: #30d158;
+}
+
+
+
+/*❌ Azul ❌*/
+.c-az{
+	color: #0091ff;
+}
+
+[c-az]{
+	color: #0091ff;
+
+}
+
+
+
+.f-az{
+	background-color: #0091ff;
+}
+
+[f-az]{
+	background-color: #0091ff;
+
+}
+
+
+
+.b-az{
+	border: solid;
+	border-width: thin;
+	border-radius: 5px;
+	border-color: #0091ff;
+}
+
+[b-az]{
+	border: solid;
+	border-width: thin;
+	border-radius: 5px;
+	border-color: #0091ff;
+}
+
+
+
+/*❌ Amarillo ❌*/
+.c-am{
+	color: yellow;
+}
+
+[c-am]{
+	color: yellow;
+
+}
+
+
+
+.f-am{
+	background-color: yellow;
+}
+
+[f-am]{
+	background-color: yellow;
+
+}
+
+
+
+.b-am{
+	border: solid;
+	border-width: thin;
+	border-radius: 5px;
+	border-color: yellow;
+}
+
+[b-am]{
+	border: solid;
+	border-width: thin;
+	border-radius: 5px;
+	border-color: yellow;
+}
+
+
+
+/*❌ Naranja ❌*/
+.c-nj{
+	color: #ff9230;
+}
+
+[c-nj]{
+	color: #ff9230;
+
+}
+
+
+
+.f-nj{
+	background-color: #ff9230;
+}
+
+[f-nj]{
+	background-color: #ff9230;
+
+}
+
+
+
+.b-nj{
+	border: solid;
+	border-width: thin;
+	border-radius: 5px;
+	border-color: #ff9230;
+}
+
+[b-nj]{
+	border: solid;
+	border-width: thin;
+	border-radius: 5px;
+	border-color: #ff9230;
+}
+
+
+
+/*❌ Violeta ❌*/
+.c-vl{
+	color: #db34f2;
+}
+
+[c-vl]{
+	color: #db34f2;
+
+}
+
+
+
+.f-vl{
+	background-color: #db34f2;
+}
+
+[f-vl]{
+	background-color: #db34f2;
+
+}
+
+
+
+.b-vl{
+	border: solid;
+	border-width: thin;
+	border-radius: 5px;
+	border-color:  #db34f2;
+}
+
+[b-vl]{
+	border: solid;
+	border-width: thin;
+	border-radius: 5px;
+	border-color:  #db34f2;
+}
+
+
+
+/*❌ Rosa ❌*/
+.c-rs{
+	color: pink;
+}
+
+[c-rs]{
+	color: pink;
+
+}
+
+
+
+.f-rs{
+	background-color: pink;
+}
+
+[f-rs]{
+	background-color: pink;
+
+}
+
+
+
+.b-rs{
+	border: solid;
+	border-width: thin;
+	border-radius: 5px;
+	border-color: pink;
+}
+
+[b-rs]{
+	border: solid;
+	border-width: thin;
+	border-radius: 5px;
+	border-color: pink;
+}
+
+
+
+
+/*❌ Marron ❌*/
+.c-mr{
+	color: brown;
+}
+
+[c-mr]{
+	color: brown;
+
+}
+
+
+
+.f-mr{
+	background-color: brown;
+}
+
+[f-mr]{
+	background-color: brown;
+
+}
+
+
+
+.b-mr{
+	border: solid;
+	border-width: thin;
+	border-radius: 5px;
+	border-color: brown;
+}
+
+[b-mr]{
+	border: solid;
+	border-width: thin;
+	border-radius: 5px;
+	border-color: brown;
+}
+
+
+
+
+/*❌ Beige ❌*/
+.c-bs{
+	color: beige;
+}
+
+[c-bs]{
+	color: beige;
+
+}
+
+
+
+.f-bs{
+	background-color: beige;
+}
+
+[f-bs]{
+	background-color: beige;
+
+}
+
+
+
+.b-bs{
+	border: solid;
+	border-width: thin;
+	border-radius: 5px;
+	border-color: beige;
+}
+
+[b-bs]{
+	border: solid;
+	border-width: thin;
+	border-radius: 5px;
+	border-color: beige;
+}
+
+
+
+
+
+
+
+/* ESTILO WEB */
+/* Estilo visual para los Clozes en la web */
+.web-cloze {
+  color: #0076d6;                  /* Color del texto */
+  border-radius: 5px;              /* Bordes redondeados */
+  border: 1px solid #0076d6;/* Línea inferior indicativa */
+}
