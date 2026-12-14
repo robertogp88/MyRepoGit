@@ -1,1 +1,0 @@
-alert("VERSION 2");
