@@ -225,12 +225,6 @@ pre div, pre p, pre br {
 }
 
 
-
-
-
-
-
-
 /* Elimina la primera linea en los elementos que tengan este selector */
 [pre_x] {
   background-color: transparent;
@@ -460,6 +454,14 @@ code{
 
 
 
+
+
+/* ESTILO WEB: Estilo visual para los Clozes en la web */
+.web-cloze {
+  color: #0076d6;                  /* Color del texto */
+  border-radius: 5px;              /* Bordes redondeados */
+  border: 1px solid #0076d6;/* Línea inferior indicativa */
+}
 
 
 
@@ -1450,18 +1452,4 @@ p {
 	border-width: thin;
 	border-radius: 5px;
 	border-color: beige;
-}
-
-
-
-
-
-
-
-/* ESTILO WEB */
-/* Estilo visual para los Clozes en la web */
-.web-cloze {
-  color: #0076d6;                  /* Color del texto */
-  border-radius: 5px;              /* Bordes redondeados */
-  border: 1px solid #0076d6;/* Línea inferior indicativa */
 }
