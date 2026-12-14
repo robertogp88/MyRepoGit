@@ -456,6 +456,14 @@ code{
 
 
 
+/* ESTILO WEB: Estilo visual para los Clozes en la web */
+.web-cloze {
+  color: #0076d6;                  /* Color del texto */
+  border-radius: 5px;              /* Bordes redondeados */
+  border: 1px solid #0076d6;/* Línea inferior indicativa */
+}
+
+
 
 
 
