@@ -1,12 +1,12 @@
 /*document.body.insertAdjacentHTML(
   "afterbegin",
   "<div style='background:yellow;color:black;padding:10px;text-align:center;font-family:sans-serif;'>JS-FUNCIONA</div>"
-);*/
+);
 
 document.body.insertAdjacentHTML(
   "afterbegin",
   "<div style='background:red;color:black;padding:10px;text-align:center;font-family:sans-serif;'>JS-FUNCIONA</div>"
-);
+);*/
 
 
 /* 🟠🟠🟠 GENERAL - GENERAL 🟠🟠🟠*/ 
