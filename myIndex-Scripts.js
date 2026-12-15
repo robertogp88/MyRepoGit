@@ -1,3 +1,16 @@
+document.addEventListener("DOMContentLoaded", () => {
+  console.log("JS enlazado y ejecutado correctamente");
+
+  const aviso = document.createElement("div");
+  aviso.textContent = "JS conectado correctamente";
+  aviso.style.cssText =
+    "position:fixed;bottom:12px;right:12px;background:#111;color:#fff;padding:8px 14px;border-radius:6px;font-family:sans-serif;font-size:14px;z-index:9999;";
+
+  document.body.appendChild(aviso);
+});
+
+
+
 /* 🟠🟠🟠 GENERAL - GENERAL 🟠🟠🟠*/ 
 /* 🟠🟠🟠 GENERAL - GENERAL 🟠🟠🟠*/
 /* 🟠🟠🟠 GENERAL - GENERAL 🟠🟠🟠*/
