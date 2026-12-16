@@ -1,39 +1,3 @@
-/* 🟠🟠🟠 GENERAL - GENERAL 🟠🟠🟠*/ 
-/* 🟠🟠🟠 GENERAL - GENERAL 🟠🟠🟠*/
-/* 🟠🟠🟠 GENERAL - GENERAL 🟠🟠🟠*/
-// PARA MOSTRAR LO OCULTADO AL HACER TAP. HAY CÓDIGO .CSS
-
-function toggleTexto(elemento) {
-  elemento.classList.toggle("mostrado");
-}
-
-
-
-// CÓDIGO JS PARA DESLIZAR Y BUSCAR EN TODOS LOS MAZOS MEDIANTE ACTION USER 1
-
-(function(){
-  function ua1() {
-    // Elimina enlaces previos si los hubiera
-    const old = document.getElementById('ankiSearchLink');
-    if (old) old.remove();
-
-    // Crea el enlace con el esquema de búsqueda vacío
-    const link = document.createElement('a');
-    link.href = 'anki://x-callback-url/search?query=';
-    link.id = 'ankiSearchLink';
-    link.style.display = 'none';
-    document.body.appendChild(link);
-
-    // Simula un clic (esto sí lo permite iOS)
-    link.click();
-  }
-
-  // Asocia la función al User Action 1
-  window.userJs1 = ua1;
-})();
-
-
-
 
 
 /* 🟦🟧🟫🟦🟧🟫 PREFORMATED 🟦🟧🟫🟦🟧🟫 */
@@ -99,69 +63,6 @@ y TAMBIEN SUS ELEMENTOS ANIDADOS.  Tambien elmina los espacios en blanco antes y
   } else {
     procesarEspacios();
   }
-})();
-
-/* 🟩🟨🟩🟨🟩🟨 CLOZES - CLOZES - CLOZES 🟩🟨🟩🟨🟩🟨*/
-/* 🟩🟨🟩🟨🟩🟨 CLOZES - CLOZES - CLOZES 🟩🟨🟩🟨🟩🟨*/
-/* 🟩🟨🟩🟨🟩🟨 CLOZES - CLOZES - CLOZES 🟩🟨🟩🟨🟩🟨*/
-
-// PARA QUE AL MOSTRARSE LA PREGUNTA VAYA DIRECTAMENTE AL CLOZE ACTIVO
-
-(function () {
-  function scrollToCloze() {
-    const cloze = document.querySelector('.cloze');
-    if (!cloze) return;
-
-    cloze.scrollIntoView({
-      behavior: 'auto',
-      block: 'center'
-      //block: 'start'
-
-    });
-  }
-
-  // Espera a que Anki termine de renderizar
-  setTimeout(scrollToCloze, 0);
-})();
-
-
-
-// MOSTRAR CLOZES INACTIVOS EN LOS CAMPOS FUERA DE REPASO 
-
-(function() {
-    // Seleccionamos todos los divs que contienen el texto sucio
-    var elementos = document.querySelectorAll('.contenido-limpio');
-    elementos.forEach(function(el) {
-        // Quitamos las etiquetas de cloze para que sea legible
-        // y envolvemos el texto del cloze en un span para apicar el estilo .cloze-limpio a los clozes inactivos
-        el.innerHTML = el.innerHTML.replace(/\{\{c\d+::(.+?)(?:::.+?)?\}\}/g, '<span class="cloze-limpio">$1</span>');
-    });
-})();
-
-
-// ABRE TODOS LOS <DETAILS> (INCLUIDOS <DETAILS> ANIDADOS) QUE TIENEN EL CLOZE ACTIVO
-
-(function openDetailsWithActiveCloze() {
-    function tryOpen() {
-        const cloze = document.querySelector(".cloze");
-        if (!cloze) return;
-
-        // Recorre todos los ancestros hacia arriba buscando etiquetas <details>
-        let parent = cloze.parentElement;
-        while (parent) {
-            if (parent.tagName && parent.tagName.toLowerCase() === "details") {
-                parent.open = true; // Abre tanto el hijo como todos los padres/abuelos
-            }
-            parent = parent.parentElement;
-        }
-    }
-
-    // Primer intento inmediato
-    tryOpen();
-
-    // Reintentos para compatibilidad con AnkiMobile / WebView
-    setTimeout(tryOpen, 50);
-    setTimeout(tryOpen, 150);
 })();
 
 
