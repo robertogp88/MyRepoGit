@@ -36,15 +36,6 @@ function toggleTexto(elemento) {
 
 
 
-/* 🟦🟧🟫🟦🟧🟫 PREFORMATED 🟦🟧🟫🟦🟧🟫 */
-/* 🟦🟧🟫🟦🟧🟫 PREFORMATED 🟦🟧🟫🟦🟧🟫 */
-/* 🟦🟧🟫🟦🟧🟫 PREFORMATED 🟦🟧🟫🟦🟧🟫 */
-
-
-
-
-
-
 /* 🟩🟨🟩🟨🟩🟨 CLOZES - CLOZES - CLOZES 🟩🟨🟩🟨🟩🟨*/
 /* 🟩🟨🟩🟨🟩🟨 CLOZES - CLOZES - CLOZES 🟩🟨🟩🟨🟩🟨*/
 /* 🟩🟨🟩🟨🟩🟨 CLOZES - CLOZES - CLOZES 🟩🟨🟩🟨🟩🟨*/
@@ -77,6 +68,8 @@ function toggleTexto(elemento) {
     });
   }
 
+
+  
   // 2. Desplazar al cloze activo
   function scrollToCloze() {
     const cloze = document.querySelector('.cloze-target');
@@ -87,6 +80,8 @@ function toggleTexto(elemento) {
     });
   }
 
+
+  
   // 3. Abrir etiquetas <details> con el cloze activo
   function openDetailsWithActiveCloze() {
     function tryOpen() {
@@ -121,31 +116,7 @@ function toggleTexto(elemento) {
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 // PARA QUE AL MOSTRARSE LA PREGUNTA VAYA DIRECTAMENTE AL CLOZE ACTIVO
-
 (function () {
   function scrollToCloze() {
     const cloze = document.querySelector('.cloze');
@@ -166,7 +137,6 @@ function toggleTexto(elemento) {
 
 
 // MOSTRAR CLOZES INACTIVOS EN LOS CAMPOS FUERA DE REPASO 
-
 (function() {
     // Seleccionamos todos los divs que contienen el texto sucio
     var elementos = document.querySelectorAll('.contenido-limpio');
@@ -178,8 +148,9 @@ function toggleTexto(elemento) {
 })();
 
 
-// ABRE TODOS LOS <DETAILS> (INCLUIDOS <DETAILS> ANIDADOS) QUE TIENEN EL CLOZE ACTIVO
 
+
+// ABRE TODOS LOS <DETAILS> (INCLUIDOS <DETAILS> ANIDADOS) QUE TIENEN EL CLOZE ACTIVO
 (function openDetailsWithActiveCloze() {
     function tryOpen() {
         const cloze = document.querySelector(".cloze");
@@ -203,98 +174,3 @@ function toggleTexto(elemento) {
     setTimeout(tryOpen, 150);
 })();
 
-
-
-
-
-
-/* 🟧🟥🟧🟥🟧🟥 SUMMARY "SMR9" - SUMMARY "SMR9" 🟧🟥🟧🟥🟧🟥 */
-/* 🟧🟥🟧🟥🟧🟥 SUMMARY "SMR9" - SUMMARY "SMR9" 🟧🟥🟧🟥🟧🟥 */
-/* 🟧🟥🟧🟥🟧🟥 SUMMARY "SMR9" - SUMMARY "SMR9" 🟧🟥🟧🟥🟧🟥 */
-
-// ETIQUETA SUMMARY CON "smr9" EN BORDE INFERIOR DCHO y CONTRACCIÓN C. CLIC/TAP
-function initSmr9Labels() {
-
-    document.querySelectorAll("summary[smr9]").forEach(summary => {
-
-        const details = summary.parentElement;
-        if (!details || details.querySelector(".smr9-label")) return;
-
-        const label = document.createElement("div");
-        label.className = "smr9-label";
-        label.textContent = "▲ " + summary.textContent.trim();
-
-        label.onclick = function(e) {
-
-            e.preventDefault();
-            e.stopPropagation();
-
-            const wasOpen = details.open;
-            const start = details.offsetHeight;
-
-            if (wasOpen) {
-
-                details.style.height = start + "px";
-                details.style.overflow = "hidden";
-
-                requestAnimationFrame(() => {
-
-                    details.open = false;
-
-                    const end = summary.offsetHeight;
-
-                    details.style.height = start + "px";
-
-                    requestAnimationFrame(() => {
-                        details.style.height = end + "px";
-                    });
-
-                });
-
-            } else {
-
-                details.open = true;
-
-                const end = details.scrollHeight;
-
-                details.style.height = summary.offsetHeight + "px";
-                details.style.overflow = "hidden";
-
-                requestAnimationFrame(() => {
-                    details.style.height = end + "px";
-                });
-
-            }
-
-            const onEnd = () => {
-
-                details.style.height = "";
-                details.style.overflow = "";
-
-                if (wasOpen) {
-                    summary.scrollIntoView({
-                        behavior: "instant",
-                        block: "start"
-                    });
-                }
-
-                details.removeEventListener("transitionend", onEnd);
-            };
-
-            details.addEventListener("transitionend", onEnd);
-
-        };
-
-        details.appendChild(label);
-
-    });
-
-}
-
-document.readyState === "complete"
-    ? initSmr9Labels()
-    : window.addEventListener("load", initSmr9Labels);
-
-/* 🟧🟥🟧🟥🟧🟥 FINAL: SUMMARY "SMR9" - SUMMARY "SMR9" 🟧🟥🟧🟥🟧🟥 */
-/* 🟧🟥🟧🟥🟧🟥 FINAL: SUMMARY "SMR9" - SUMMARY "SMR9" 🟧🟥🟧🟥🟧🟥 */
-/* 🟧🟥🟧🟥🟧🟥 FINAL: SUMMARY "SMR9" - SUMMARY "SMR9" 🟧🟥🟧🟥🟧🟥 */
